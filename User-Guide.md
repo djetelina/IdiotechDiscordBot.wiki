@@ -24,7 +24,7 @@ Whenever you are lost and don't want to open this guide, use `!help command` or 
 
 #### !time
 
-Shows local time in San Francisco, New York, London and Sydney
+Shows local time in San Francisco, New York, London and Sydney (in that order).
 
 Subcommands:
 
@@ -39,23 +39,23 @@ london     | Shows only London and it's UTC position
 
 #### !github, !reddit, !twitter
 
-These commands show links to this bot's github, /r/idiotechgaming and Idiotech's twitter
+These commands show links to this bot's github, /r/idiotechgaming and Idiotech's twitter.
 
 #### !twitch
 
-Links to Idiotech's twitch channel. If stream is online, shows number of viewers and game played
+Links to Idiotech's twitch channel. If stream is online, shows number of viewers and game played, else it will state that the stream is offline.
 
 #### !youtube
 
-Links to latest video by Idiotech
+Links to latest video uploaded by Idiotech on YouTube.
 
 #### !facebook
 
-Links to Idiotech's Facebook and shows newest facebook post
+Links to Idiotech's Facebook and shows his latest facebook post.
 
 #### !rules
 
-Points everyone in the channel to #rules room
+Points everyone in the channel to #rules room.
 
 ### Games
 
@@ -75,9 +75,9 @@ leave      |    -      | Leaves a community game you were playing
 
 ##### Example
 
-I want to get an Overwatch group going, I'll use these commands:
+If I wanted to get an Overwatch group going, I'll use these commands:
 
-`!game open Overwatch (EU)` - I specified EU, because I want it to be clear on first glance
+`!game open Overwatch (EU)` - I specified EU, because I want it to be clear on first glance to other people.
 
 `!game description Add me on Battle.net (iScrE4m#2299) and whisper to me on there!`
 
@@ -85,20 +85,48 @@ Now everyone who does `!game join Overwatch (EU)` will get a PM from the bot: `Y
 
 #### !overwatch <region> <battletag>
 
-Fetches overwatch stats of player with specified battletaged on specified region. Please note that battletag is case sensitive!
+Fetches overwatch stats of player with specified battletag on specified region. Please note that battletag is case sensitive!
 
 ![!overwatch result](http://i.imgur.com/yGmuNrg.png)
 
 #### !release
 
-List of games and countdown until their releases.
+List of games and countdown until their releases. Games with staggered release dates will show the latest release date. Game release dates are subject to change at any time.
 
-You can also provide additional argument, the bot will check if any of the games start with the argument you provided and lists only those
+You can also provide additional argument, the bot will check if any of the games start with the argument you provided and lists only those.
 
 ![!release result](http://i.imgur.com/Ng6aESo.png)
 
 #### !steam
 
-Checks the availability of Steam servers
+Checks the availability of Steam's servers. Returns status of Login, Community and Economy servers.
 
-TODO: Giveaways, Stats, Versioning
+### Stats
+
+#### !stats
+
+Want to find out how many commands the bot has served (since tracking this begun)? !stats will return the amount of commands served in lifetime and how many have been served since the last bot restart. Usage: `!stats`
+
+Want to find out how many games have been given away using the bot's Giveaway commands? This command will return the amount of games giveaways hosted in lifetime and since restart. Usage: `!stats giveaways`
+
+#### !version
+
+Returns the current version of the bot.
+
+#### !changelog
+
+Sends a private message to the user whom called it with the change log for the bot.
+
+### Giveaways
+
+####!giveaway
+
+Subcommand | Arguments | Result
+-----------|-----------|--------
+open       | minutes - gamename  | Prepares a giveaway
+code       | game code/key | Enter a game code/key to be sent to the winner
+link       |    url    | Link to the games store page, this will be shared when giveaway is confirmed
+description|description| Add a description for the giveaway, to be shared when giveaway is confirmed
+confirm    |    -      | Confirms and opens the giveaway for entries 
+enroll     | gamename  | Joins a community game
+cancel     |    -      | Cancels your current giveaway if you are hosting one
